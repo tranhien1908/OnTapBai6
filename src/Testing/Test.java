@@ -16,4 +16,6 @@ public class Test {
         double tongTien = ql.tinhTongTien(CMND);
         System.out.println("Tong tien khach tro co CMND " + CMND + " la: " + tongTien);
     }
+
+    //Mã Sv: 23115053122312
 }
